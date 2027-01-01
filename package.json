@@ -1,0 +1,1 @@
+{"name":"explora-el-mundo","version":"1.0.0","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.js","check":"node --check app/countries.js && node --check app/map.js && node --check app/quiz.js && node --check app/main.js && node --test tests/*.test.js"}}
